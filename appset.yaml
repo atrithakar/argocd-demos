@@ -23,7 +23,7 @@ spec:
         targetRevision: main
         path: '{{path}}'
       destination:
-        server: http://localhost:33893
+        server: http://192.168.53.46:33893
         namespace: default
       syncPolicy:
         automated:
